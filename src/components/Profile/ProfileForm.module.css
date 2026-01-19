@@ -1,0 +1,28 @@
+.form {
+  width: 95%;
+  max-width: 25rem;
+  margin: 5rem auto;
+  background-color: #1a2a44; /* changed from #f5efeb */
+  color: #f5efeb; /* optional: make text readable on dark bg */
+}
+
+.control label {
+  color: #f5efeb; /* make labels visible on dark bg */
+}
+
+.control input {
+  background-color: #273958; /* darker input field for contrast */
+  color: #f5efeb;
+  border: 1px solid #3b4f6e; /* subtle border */
+}
+
+.action button {
+  background-color: #3b5aa7; /* slightly lighter button */
+  border: 1px solid #3b5aa7;
+  color: #f5efeb;
+}
+
+.action button:hover {
+  background-color: #1f3a6c; /* darker on hover */
+  border-color: #1f3a6c;
+}

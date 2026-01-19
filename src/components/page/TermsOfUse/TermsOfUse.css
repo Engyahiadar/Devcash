@@ -1,0 +1,20 @@
+.term-container {
+  padding: 20px 20px;
+  background-color: #1e2a38;
+  height: calc(100vh - 80px);
+  overflow-y: auto;
+  padding-top: 80px;
+}
+.term-container::-webkit-scrollbar {
+  width: 8px; /* Width of scrollbar */
+}
+
+.term-container::-webkit-scrollbar-track {
+  background: #f5f7fa; /* Track color */
+}
+
+.term-container::-webkit-scrollbar-thumb {
+  background-color: #c8d9e6; /* Scroll thumb color */
+  border-radius: 1px;
+  border: 2px solid #c8d9e6; /* Space between track and thumb */
+}

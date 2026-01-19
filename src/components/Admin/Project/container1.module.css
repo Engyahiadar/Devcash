@@ -1,0 +1,33 @@
+.container1 {
+  margin: auto;
+  width: 95%;
+  max-width: 1200px;
+  padding: 20px;
+  padding-top: 90px; /* <- add this */
+  min-height: calc(100vh - 90px);
+}
+
+.centerBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* full screen height */
+  flex-direction: column; /* so spinner + text are stacked */
+}
+
+@media (min-width: 1291px) {
+  .container1 {
+    width: 1200px;
+  }
+}
+.edit-background {
+  background-color: #000e28;
+  background: linear-gradient(
+    to top,
+    #003266 0%,
+    #001f3f 30%,
+    #000e28 70%,
+    #001632 100%
+  );
+  min-height: 100vh; /* لضمان أن الخلفية تغطي الصفحة كلها */
+}

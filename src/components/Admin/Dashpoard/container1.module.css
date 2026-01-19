@@ -1,0 +1,9 @@
+.container1{
+    margin: auto;
+}
+
+@media (min-width: 1291px) {
+    .container1{
+        width: 1200px;
+    }    
+}

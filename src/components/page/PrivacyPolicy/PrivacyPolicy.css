@@ -1,0 +1,82 @@
+.privacy-container {
+  padding: 100px 20px;
+  background-color: #1e2a38;
+  height: calc(100vh - 80px);
+  overflow-y: auto;
+  padding-top: 80px;
+}
+.privacy-container::-webkit-scrollbar {
+  width: 8px; /* Width of scrollbar */
+}
+
+.privacy-container::-webkit-scrollbar-track {
+  background: #f5f7fa; /* Track color */
+}
+
+.privacy-container::-webkit-scrollbar-thumb {
+  background-color: #c8d9e6; /* Scroll thumb color */
+  border-radius: 1px;
+  border: 2px solid #c8d9e6; /* Space between track and thumb */
+}
+
+/* Header */
+.header-box {
+  margin-bottom: 2rem;
+  color: #c8d9e6;
+}
+.privacy-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+.privacy-subtitle {
+  color: #a0b0c0;
+  margin-bottom: 1rem;
+}
+.header-text {
+  color: #c8d9e6;
+  margin-top: 1rem;
+}
+
+/* Accordion sections */
+.privacy-section {
+  margin-bottom: 1.5rem;
+  background-color: #567c8d;
+  color: #000000;
+  border-radius: 8px;
+}
+.section-summary {
+  background-color: #567c8d;
+}
+.section-summary .MuiTypography-root {
+  font-weight: bold;
+}
+.section-details {
+  background-color: #f0f8ff;
+  padding: 1rem;
+}
+
+/* Lists and definitions */
+.definition-list dt {
+  font-weight: bold;
+  margin-top: 1rem;
+}
+.definition-list dd {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Chips styling */
+.cookie-chip {
+  margin-bottom: 0.5rem;
+}
+
+/* Contact section */
+.contact-box {
+  margin-top: 2rem;
+  padding: 1rem;
+  color: #c8d9e6;
+}
+.contact-link {
+  color: #4fc3f7;
+}
